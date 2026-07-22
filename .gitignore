@@ -1,0 +1,40 @@
+# Este repositorio publica SOLO el trabajo de investigación y sus resultados.
+# Estrategia: ignorar TODO por defecto y permitir explícitamente cada archivo.
+# (El sistema en vivo, el dashboard, las herramientas y los datos quedan fuera,
+#  aunque sigan existiendo en el disco local.)
+
+/*
+
+# Raíz
+!.gitignore
+!README.md
+!requirements.txt
+
+# Universo de mercados estudiado
+!config/
+config/*
+!config/assets.yaml
+
+# Documentación de la investigación
+!docs/
+docs/*
+!docs/RESEARCH_FINDINGS.md
+!docs/equity_curve.png
+
+# Código de investigación (solo el motor validado)
+!src/
+src/*
+!src/strategy/
+src/strategy/*
+!src/strategy/trend_engine.py
+
+# Scripts de validación y pipeline de datos
+!core/
+core/*
+!core/validate_momentum_longhist.py
+!core/fetch_daily_history.py
+
+# Tests de correctitud
+!tests/
+tests/*
+!tests/test_trend_engine.py

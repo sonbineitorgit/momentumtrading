@@ -1,0 +1,17 @@
+crypto:
+  - symbol: "BTC-USD"
+    name: "Bitcoin"
+  - symbol: "ETH-USD"
+    name: "Ethereum"
+  - symbol: "SOL-USD"
+    name: "Solana"
+
+tradfi:
+  - symbol: "NQ=F"
+    name: "Nasdaq 100 Futures"
+  - symbol: "ES=F"
+    name: "S&P 500 Futures"
+  - symbol: "GC=F"
+    name: "Gold Futures"
+  - symbol: "SI=F"
+    name: "Silver Futures"
